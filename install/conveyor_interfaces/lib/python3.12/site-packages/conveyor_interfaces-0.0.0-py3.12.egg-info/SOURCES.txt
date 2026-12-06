@@ -4,3 +4,9 @@ conveyor_interfaces.egg-info/PKG-INFO
 conveyor_interfaces.egg-info/SOURCES.txt
 conveyor_interfaces.egg-info/dependency_links.txt
 conveyor_interfaces.egg-info/top_level.txt
+conveyor_interfaces/msg/__init__.py
+conveyor_interfaces/msg/_belt_command.py
+conveyor_interfaces/msg/_box_state.py
+conveyor_interfaces/msg/_system_alert.py
+conveyor_interfaces/srv/__init__.py
+conveyor_interfaces/srv/_set_mode.py
