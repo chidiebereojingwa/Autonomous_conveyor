@@ -8,12 +8,14 @@ setup.py
 ../../build/conveyor_system/conveyor_system.egg-info/requires.txt
 ../../build/conveyor_system/conveyor_system.egg-info/top_level.txt
 ../../build/conveyor_system/conveyor_system.egg-info/zip-safe
+config/system_params.yaml
 conveyor_system/__init__.py
 conveyor_system/control_node.py
 conveyor_system/logger_node.py
 conveyor_system/operator_service_node.py
 conveyor_system/safety_supervisor_node.py
 conveyor_system/sensor_node.py
+launch/conveyor_system.launch.py
 resource/conveyor_system
 test/test_copyright.py
 test/test_flake8.py

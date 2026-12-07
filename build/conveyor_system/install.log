@@ -12,6 +12,8 @@
 /home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages/conveyor_system/__pycache__/sensor_node.cpython-312.pyc
 /home/ojingwa/conveyor_ws/install/conveyor_system/share/ament_index/resource_index/packages/conveyor_system
 /home/ojingwa/conveyor_ws/install/conveyor_system/share/conveyor_system/package.xml
+/home/ojingwa/conveyor_ws/install/conveyor_system/share/conveyor_system/launch/conveyor_system.launch.py
+/home/ojingwa/conveyor_ws/install/conveyor_system/share/conveyor_system/config/system_params.yaml
 /home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages/conveyor_system-0.0.0-py3.12.egg-info/SOURCES.txt
 /home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages/conveyor_system-0.0.0-py3.12.egg-info/zip-safe
 /home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages/conveyor_system-0.0.0-py3.12.egg-info/entry_points.txt
