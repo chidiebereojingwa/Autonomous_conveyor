@@ -1,0 +1,188 @@
+[0.866s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.868s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=14, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x744a5e26fe30>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x744a5e20f740>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x744a5e20f740>>)
+[1.045s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.045s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.046s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.046s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.046s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.046s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.046s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ojingwa/conveyor_ws'
+[1.047s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.047s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.047s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.047s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.047s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.048s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.048s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.048s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.048s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.120s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.120s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.120s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.120s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.120s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.121s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.121s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.121s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.121s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.121s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.121s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.122s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.122s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.122s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.123s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.123s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[1.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_interfaces) by extension 'ignore'
+[1.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_interfaces) by extension 'ignore_ament_install'
+[1.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_interfaces) by extensions ['colcon_pkg']
+[1.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_interfaces) by extension 'colcon_pkg'
+[1.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_interfaces) by extensions ['colcon_meta']
+[1.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_interfaces) by extension 'colcon_meta'
+[1.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_interfaces) by extensions ['ros']
+[1.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_interfaces) by extension 'ros'
+[1.135s] WARNING:colcon.colcon_core.package_identification:ROS package 'conveyor_interfaces' in 'src/conveyor_interfaces' has more than one build type
+[1.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_interfaces) by extensions ['cmake', 'python']
+[1.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_interfaces) by extension 'cmake'
+[1.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_interfaces) by extension 'python'
+[1.139s] DEBUG:colcon.colcon_core.package_identification:Package 'src/conveyor_interfaces' with type 'cmake' and name 'conveyor_interfaces'
+[1.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_system) by extensions ['ignore', 'ignore_ament_install']
+[1.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_system) by extension 'ignore'
+[1.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_system) by extension 'ignore_ament_install'
+[1.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_system) by extensions ['colcon_pkg']
+[1.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_system) by extension 'colcon_pkg'
+[1.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_system) by extensions ['colcon_meta']
+[1.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_system) by extension 'colcon_meta'
+[1.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_system) by extensions ['ros']
+[1.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/conveyor_system) by extension 'ros'
+[1.143s] DEBUG:colcon.colcon_core.package_identification:Package 'src/conveyor_system' with type 'ros.ament_python' and name 'conveyor_system'
+[1.143s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.143s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.143s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.143s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.143s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.215s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.215s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.230s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/ojingwa/conveyor_ws/install
+[1.233s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/ojingwa/ros2_ws/install
+[1.240s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 373 installed packages in /opt/ros/jazzy
+[1.242s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.490s] Level 5:colcon.colcon_core.verb:set package 'conveyor_interfaces' build argument 'cmake_args' from command line to 'None'
+[1.491s] Level 5:colcon.colcon_core.verb:set package 'conveyor_interfaces' build argument 'cmake_target' from command line to 'None'
+[1.491s] Level 5:colcon.colcon_core.verb:set package 'conveyor_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.491s] Level 5:colcon.colcon_core.verb:set package 'conveyor_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[1.491s] Level 5:colcon.colcon_core.verb:set package 'conveyor_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[1.491s] Level 5:colcon.colcon_core.verb:set package 'conveyor_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[1.491s] Level 5:colcon.colcon_core.verb:set package 'conveyor_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[1.491s] Level 5:colcon.colcon_core.verb:set package 'conveyor_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[1.491s] Level 5:colcon.colcon_core.verb:set package 'conveyor_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.491s] DEBUG:colcon.colcon_core.verb:Building package 'conveyor_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ojingwa/conveyor_ws/build/conveyor_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ojingwa/conveyor_ws/install/conveyor_interfaces', 'merge_install': False, 'path': '/home/ojingwa/conveyor_ws/src/conveyor_interfaces', 'symlink_install': False, 'test_result_base': None}
+[1.492s] Level 5:colcon.colcon_core.verb:set package 'conveyor_system' build argument 'cmake_args' from command line to 'None'
+[1.492s] Level 5:colcon.colcon_core.verb:set package 'conveyor_system' build argument 'cmake_target' from command line to 'None'
+[1.492s] Level 5:colcon.colcon_core.verb:set package 'conveyor_system' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.492s] Level 5:colcon.colcon_core.verb:set package 'conveyor_system' build argument 'cmake_clean_cache' from command line to 'False'
+[1.492s] Level 5:colcon.colcon_core.verb:set package 'conveyor_system' build argument 'cmake_clean_first' from command line to 'False'
+[1.492s] Level 5:colcon.colcon_core.verb:set package 'conveyor_system' build argument 'cmake_force_configure' from command line to 'False'
+[1.492s] Level 5:colcon.colcon_core.verb:set package 'conveyor_system' build argument 'ament_cmake_args' from command line to 'None'
+[1.492s] Level 5:colcon.colcon_core.verb:set package 'conveyor_system' build argument 'catkin_cmake_args' from command line to 'None'
+[1.492s] Level 5:colcon.colcon_core.verb:set package 'conveyor_system' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.492s] DEBUG:colcon.colcon_core.verb:Building package 'conveyor_system' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ojingwa/conveyor_ws/build/conveyor_system', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ojingwa/conveyor_ws/install/conveyor_system', 'merge_install': False, 'path': '/home/ojingwa/conveyor_ws/src/conveyor_system', 'symlink_install': False, 'test_result_base': None}
+[1.492s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.495s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.495s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ojingwa/conveyor_ws/src/conveyor_interfaces'
+[1.512s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.512s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.513s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.535s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ojingwa/conveyor_ws/build/conveyor_interfaces': /usr/bin/cmake --build /home/ojingwa/conveyor_ws/build/conveyor_interfaces -- -j14 -l14
+[2.683s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ojingwa/conveyor_ws/build/conveyor_interfaces' returned '0': /usr/bin/cmake --build /home/ojingwa/conveyor_ws/build/conveyor_interfaces -- -j14 -l14
+[2.703s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ojingwa/conveyor_ws/build/conveyor_interfaces': /usr/bin/cmake --install /home/ojingwa/conveyor_ws/build/conveyor_interfaces
+[2.858s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(conveyor_interfaces)
+[2.860s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ojingwa/conveyor_ws/build/conveyor_interfaces' returned '0': /usr/bin/cmake --install /home/ojingwa/conveyor_ws/build/conveyor_interfaces
+[2.876s] Level 1:colcon.colcon_core.environment:checking '/home/ojingwa/conveyor_ws/install/conveyor_interfaces' for CMake module files
+[2.878s] Level 1:colcon.colcon_core.environment:checking '/home/ojingwa/conveyor_ws/install/conveyor_interfaces' for CMake config files
+[2.879s] Level 1:colcon.colcon_core.shell:create_environment_hook('conveyor_interfaces', 'cmake_prefix_path')
+[2.879s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/share/conveyor_interfaces/hook/cmake_prefix_path.ps1'
+[2.882s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/share/conveyor_interfaces/hook/cmake_prefix_path.dsv'
+[2.883s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/share/conveyor_interfaces/hook/cmake_prefix_path.sh'
+[2.885s] Level 1:colcon.colcon_core.environment:checking '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/lib'
+[2.885s] Level 1:colcon.colcon_core.shell:create_environment_hook('conveyor_interfaces', 'ld_library_path_lib')
+[2.885s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/share/conveyor_interfaces/hook/ld_library_path_lib.ps1'
+[2.886s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/share/conveyor_interfaces/hook/ld_library_path_lib.dsv'
+[2.887s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/share/conveyor_interfaces/hook/ld_library_path_lib.sh'
+[2.887s] Level 1:colcon.colcon_core.environment:checking '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/bin'
+[2.887s] Level 1:colcon.colcon_core.environment:checking '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/lib/pkgconfig/conveyor_interfaces.pc'
+[2.888s] Level 1:colcon.colcon_core.environment:checking '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/lib/python3.12/site-packages'
+[2.888s] Level 1:colcon.colcon_core.shell:create_environment_hook('conveyor_interfaces', 'pythonpath')
+[2.889s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/share/conveyor_interfaces/hook/pythonpath.ps1'
+[2.890s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/share/conveyor_interfaces/hook/pythonpath.dsv'
+[2.890s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/share/conveyor_interfaces/hook/pythonpath.sh'
+[2.891s] Level 1:colcon.colcon_core.environment:checking '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/bin'
+[2.892s] INFO:colcon.colcon_core.shell:Creating package script '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/share/conveyor_interfaces/package.ps1'
+[2.895s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/share/conveyor_interfaces/package.dsv'
+[2.897s] INFO:colcon.colcon_core.shell:Creating package script '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/share/conveyor_interfaces/package.sh'
+[2.899s] INFO:colcon.colcon_core.shell:Creating package script '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/share/conveyor_interfaces/package.bash'
+[2.901s] INFO:colcon.colcon_core.shell:Creating package script '/home/ojingwa/conveyor_ws/install/conveyor_interfaces/share/conveyor_interfaces/package.zsh'
+[2.903s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ojingwa/conveyor_ws/install/conveyor_interfaces/share/colcon-core/packages/conveyor_interfaces)
+[2.904s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ojingwa/conveyor_ws/src/conveyor_system' with build type 'ament_python'
+[2.904s] Level 1:colcon.colcon_core.shell:create_environment_hook('conveyor_system', 'ament_prefix_path')
+[2.905s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ojingwa/conveyor_ws/install/conveyor_system/share/conveyor_system/hook/ament_prefix_path.ps1'
+[2.906s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ojingwa/conveyor_ws/install/conveyor_system/share/conveyor_system/hook/ament_prefix_path.dsv'
+[2.908s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ojingwa/conveyor_ws/install/conveyor_system/share/conveyor_system/hook/ament_prefix_path.sh'
+[2.909s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.909s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.575s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ojingwa/conveyor_ws/src/conveyor_system'
+[3.575s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.575s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.366s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: update_catalog, bdist_wheel, install_data, register, easy_install, install_egg_info, editable_wheel, bdist_egg, init_catalog, extract_messages, build, install, test, build_py, install_lib, develop, clean, build_clib, symlink_data, bdist_rpm, build_ext, sdist, upload, compile_catalog, check, install_headers, dist_info, rotate, bdist_dumb, bdist, egg_info, build_scripts, saveopts, alias, setopt, upload_docs, install_scripts
+[5.371s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ojingwa/conveyor_ws/src/conveyor_system': PYTHONPATH=/home/ojingwa/conveyor_ws/build/conveyor_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages:/home/ojingwa/conveyor_ws/install/conveyor_interfaces/lib/python3.12/site-packages:/home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/conveyor_system build --build-base /home/ojingwa/conveyor_ws/build/conveyor_system/build install --record /home/ojingwa/conveyor_ws/build/conveyor_system/install.log --install-scripts $base/lib/conveyor_system --single-version-externally-managed install_data
+[6.389s] Level 1:colcon.colcon_core.environment:checking '/home/ojingwa/conveyor_ws/install/conveyor_system' for CMake module files
+[6.391s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ojingwa/conveyor_ws/src/conveyor_system' returned '0': PYTHONPATH=/home/ojingwa/conveyor_ws/build/conveyor_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages:/home/ojingwa/conveyor_ws/install/conveyor_interfaces/lib/python3.12/site-packages:/home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/conveyor_system build --build-base /home/ojingwa/conveyor_ws/build/conveyor_system/build install --record /home/ojingwa/conveyor_ws/build/conveyor_system/install.log --install-scripts $base/lib/conveyor_system --single-version-externally-managed install_data
+[6.391s] Level 1:colcon.colcon_core.environment:checking '/home/ojingwa/conveyor_ws/install/conveyor_system' for CMake config files
+[6.392s] Level 1:colcon.colcon_core.environment:checking '/home/ojingwa/conveyor_ws/install/conveyor_system/lib'
+[6.393s] Level 1:colcon.colcon_core.environment:checking '/home/ojingwa/conveyor_ws/install/conveyor_system/bin'
+[6.393s] Level 1:colcon.colcon_core.environment:checking '/home/ojingwa/conveyor_ws/install/conveyor_system/lib/pkgconfig/conveyor_system.pc'
+[6.393s] Level 1:colcon.colcon_core.environment:checking '/home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages'
+[6.394s] Level 1:colcon.colcon_core.shell:create_environment_hook('conveyor_system', 'pythonpath')
+[6.394s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ojingwa/conveyor_ws/install/conveyor_system/share/conveyor_system/hook/pythonpath.ps1'
+[6.395s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ojingwa/conveyor_ws/install/conveyor_system/share/conveyor_system/hook/pythonpath.dsv'
+[6.396s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ojingwa/conveyor_ws/install/conveyor_system/share/conveyor_system/hook/pythonpath.sh'
+[6.397s] Level 1:colcon.colcon_core.environment:checking '/home/ojingwa/conveyor_ws/install/conveyor_system/bin'
+[6.397s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(conveyor_system)
+[6.398s] INFO:colcon.colcon_core.shell:Creating package script '/home/ojingwa/conveyor_ws/install/conveyor_system/share/conveyor_system/package.ps1'
+[6.400s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ojingwa/conveyor_ws/install/conveyor_system/share/conveyor_system/package.dsv'
+[6.402s] INFO:colcon.colcon_core.shell:Creating package script '/home/ojingwa/conveyor_ws/install/conveyor_system/share/conveyor_system/package.sh'
+[6.403s] INFO:colcon.colcon_core.shell:Creating package script '/home/ojingwa/conveyor_ws/install/conveyor_system/share/conveyor_system/package.bash'
+[6.403s] INFO:colcon.colcon_core.shell:Creating package script '/home/ojingwa/conveyor_ws/install/conveyor_system/share/conveyor_system/package.zsh'
+[6.404s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ojingwa/conveyor_ws/install/conveyor_system/share/colcon-core/packages/conveyor_system)
+[6.405s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[6.406s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[6.407s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[6.408s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[6.479s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[6.480s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[6.480s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[6.480s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[6.491s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[6.491s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[6.492s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ojingwa/conveyor_ws/install/local_setup.ps1'
+[6.494s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ojingwa/conveyor_ws/install/_local_setup_util_ps1.py'
+[6.496s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ojingwa/conveyor_ws/install/setup.ps1'
+[6.498s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ojingwa/conveyor_ws/install/local_setup.sh'
+[6.500s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ojingwa/conveyor_ws/install/_local_setup_util_sh.py'
+[6.501s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ojingwa/conveyor_ws/install/setup.sh'
+[6.503s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ojingwa/conveyor_ws/install/local_setup.bash'
+[6.505s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ojingwa/conveyor_ws/install/setup.bash'
+[6.507s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ojingwa/conveyor_ws/install/local_setup.zsh'
+[6.511s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ojingwa/conveyor_ws/install/setup.zsh'

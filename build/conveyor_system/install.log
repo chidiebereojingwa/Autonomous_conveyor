@@ -20,4 +20,7 @@
 /home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages/conveyor_system-0.0.0-py3.12.egg-info/dependency_links.txt
 /home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages/conveyor_system-0.0.0-py3.12.egg-info/PKG-INFO
 /home/ojingwa/conveyor_ws/install/conveyor_system/lib/conveyor_system/control_node
+/home/ojingwa/conveyor_ws/install/conveyor_system/lib/conveyor_system/logger_node
+/home/ojingwa/conveyor_ws/install/conveyor_system/lib/conveyor_system/operator_service_node
+/home/ojingwa/conveyor_ws/install/conveyor_system/lib/conveyor_system/safety_supervisor_node
 /home/ojingwa/conveyor_ws/install/conveyor_system/lib/conveyor_system/sensor_node

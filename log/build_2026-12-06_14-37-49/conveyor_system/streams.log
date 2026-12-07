@@ -1,0 +1,28 @@
+[2.463s] Invoking command in '/home/ojingwa/conveyor_ws/src/conveyor_system': PYTHONPATH=/home/ojingwa/conveyor_ws/build/conveyor_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages:/home/ojingwa/conveyor_ws/install/conveyor_interfaces/lib/python3.12/site-packages:/home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/conveyor_system build --build-base /home/ojingwa/conveyor_ws/build/conveyor_system/build install --record /home/ojingwa/conveyor_ws/build/conveyor_system/install.log --install-scripts $base/lib/conveyor_system --single-version-externally-managed install_data
+[2.974s] running egg_info
+[3.004s] writing ../../build/conveyor_system/conveyor_system.egg-info/PKG-INFO
+[3.006s] writing dependency_links to ../../build/conveyor_system/conveyor_system.egg-info/dependency_links.txt
+[3.006s] writing entry points to ../../build/conveyor_system/conveyor_system.egg-info/entry_points.txt
+[3.007s] writing requirements to ../../build/conveyor_system/conveyor_system.egg-info/requires.txt
+[3.007s] writing top-level names to ../../build/conveyor_system/conveyor_system.egg-info/top_level.txt
+[3.072s] reading manifest file '../../build/conveyor_system/conveyor_system.egg-info/SOURCES.txt'
+[3.073s] writing manifest file '../../build/conveyor_system/conveyor_system.egg-info/SOURCES.txt'
+[3.074s] running build
+[3.074s] running build_py
+[3.075s] copying conveyor_system/operator_service_node.py -> /home/ojingwa/conveyor_ws/build/conveyor_system/build/lib/conveyor_system
+[3.075s] running install
+[3.087s] running install_lib
+[3.117s] copying /home/ojingwa/conveyor_ws/build/conveyor_system/build/lib/conveyor_system/operator_service_node.py -> /home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages/conveyor_system
+[3.119s] byte-compiling /home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages/conveyor_system/operator_service_node.py to operator_service_node.cpython-312.pyc
+[3.122s] running install_data
+[3.123s] running install_egg_info
+[3.167s] removing '/home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages/conveyor_system-0.0.0-py3.12.egg-info' (and everything under it)
+[3.169s] Copying ../../build/conveyor_system/conveyor_system.egg-info to /home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages/conveyor_system-0.0.0-py3.12.egg-info
+[3.173s] running install_scripts
+[3.426s] Installing control_node script to /home/ojingwa/conveyor_ws/install/conveyor_system/lib/conveyor_system
+[3.427s] Installing logger_node script to /home/ojingwa/conveyor_ws/install/conveyor_system/lib/conveyor_system
+[3.427s] Installing operator_service_node script to /home/ojingwa/conveyor_ws/install/conveyor_system/lib/conveyor_system
+[3.428s] Installing safety_supervisor_node script to /home/ojingwa/conveyor_ws/install/conveyor_system/lib/conveyor_system
+[3.428s] Installing sensor_node script to /home/ojingwa/conveyor_ws/install/conveyor_system/lib/conveyor_system
+[3.429s] writing list of installed files to '/home/ojingwa/conveyor_ws/build/conveyor_system/install.log'
+[3.483s] Invoked command in '/home/ojingwa/conveyor_ws/src/conveyor_system' returned '0': PYTHONPATH=/home/ojingwa/conveyor_ws/build/conveyor_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages:/home/ojingwa/conveyor_ws/install/conveyor_interfaces/lib/python3.12/site-packages:/home/ojingwa/conveyor_ws/install/conveyor_system/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/conveyor_system build --build-base /home/ojingwa/conveyor_ws/build/conveyor_system/build install --record /home/ojingwa/conveyor_ws/build/conveyor_system/install.log --install-scripts $base/lib/conveyor_system --single-version-externally-managed install_data
